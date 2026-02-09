@@ -1,0 +1,226 @@
+<mxfile host="Electron" modified="2025-12-16T16:17:25.667Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/24.0.4 Chrome/120.0.6099.109 Electron/28.1.0 Safari/537.36" etag="EBlLcP3H_nnRLM-8rvkt" version="24.0.4" type="device">
+  <diagram name="Страница — 1" id="UjRLoqReRkcEQY6V05sX">
+    <mxGraphModel dx="2436" dy="1267" grid="0" gridSize="10" guides="0" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="i9uNwf37byWOV-dA2p1B-1" value="Номер телефона" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="70" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-2" value="Адрес" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="235" y="70" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-3" value="Фото" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="414" y="70" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-4" value="Почта" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="610" y="70" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-6" value="Личные заметки" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="800" y="70" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-7" value="Данные родственников" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="981" y="70" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-8" value="Рабочие учетные записи" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="70" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-9" value="Голос" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1375" y="70" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-10" value="Кибер&lt;div&gt;Скрипткиди&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FF3333;" vertex="1" parent="1">
+          <mxGeometry x="25" y="180" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-11" value="Личное&lt;div&gt;Государство&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFF33;" vertex="1" parent="1">
+          <mxGeometry x="25" y="300" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-12" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#00FF00;" vertex="1" parent="1">
+          <mxGeometry x="25" y="420" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-13" value="Кибер&lt;div&gt;Скрипткиди&lt;/div&gt;&lt;div&gt;Личное&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FF3333;" vertex="1" parent="1">
+          <mxGeometry x="220" y="180" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-14" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFF33;" vertex="1" parent="1">
+          <mxGeometry x="220" y="300" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-15" value="Компании" style="ellipse;whiteSpace=wrap;html=1;fillColor=#00FF00;" vertex="1" parent="1">
+          <mxGeometry x="220" y="420" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-16" value="Кибер&lt;div&gt;Личное&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FF3333;" vertex="1" parent="1">
+          <mxGeometry x="400" y="180" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-17" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFF33;" vertex="1" parent="1">
+          <mxGeometry x="400" y="300" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-18" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#00FF00;" vertex="1" parent="1">
+          <mxGeometry x="400" y="420" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-19" value="Кибер&lt;div&gt;Скрипткиди&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FF3333;" vertex="1" parent="1">
+          <mxGeometry x="595" y="180" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-20" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFF33;" vertex="1" parent="1">
+          <mxGeometry x="595" y="300" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-21" value="Компании" style="ellipse;whiteSpace=wrap;html=1;fillColor=#00FF00;" vertex="1" parent="1">
+          <mxGeometry x="595" y="420" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-25" value="Кибер&lt;div&gt;Личное&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FF3333;" vertex="1" parent="1">
+          <mxGeometry x="785" y="180" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-26" value="Компании" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFF33;" vertex="1" parent="1">
+          <mxGeometry x="785" y="300" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-27" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#00FF00;" vertex="1" parent="1">
+          <mxGeometry x="785" y="420" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-28" value="Личное&lt;div&gt;Кибер&lt;/div&gt;&lt;div&gt;Скрипткиди&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FF3333;" vertex="1" parent="1">
+          <mxGeometry x="970" y="180" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-29" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFF33;" vertex="1" parent="1">
+          <mxGeometry x="970" y="300" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-30" value="Компании" style="ellipse;whiteSpace=wrap;html=1;fillColor=#00FF00;" vertex="1" parent="1">
+          <mxGeometry x="970" y="420" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-31" value="Кибер&lt;div&gt;Скрипткиди&lt;/div&gt;&lt;div&gt;Личное&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FF3333;" vertex="1" parent="1">
+          <mxGeometry x="1165" y="180" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-32" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFF33;" vertex="1" parent="1">
+          <mxGeometry x="1165" y="300" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-33" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#00FF00;" vertex="1" parent="1">
+          <mxGeometry x="1165" y="420" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-34" value="Кибер" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FF3333;" vertex="1" parent="1">
+          <mxGeometry x="1360" y="180" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-35" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFF33;" vertex="1" parent="1">
+          <mxGeometry x="1360" y="300" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-36" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#00FF00;" vertex="1" parent="1">
+          <mxGeometry x="1360" y="420" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-40" value="Спам&lt;div&gt;Попытки входа на различные сервисы&lt;/div&gt;&lt;div&gt;Мошенничество&lt;/div&gt;&lt;div&gt;Угрозы&lt;/div&gt;&lt;div&gt;Слежка&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#FFCCCC;" vertex="1" parent="1">
+          <mxGeometry x="20" y="540" width="160" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-41" value="Угрозы&lt;div&gt;Физическая опасность&lt;/div&gt;&lt;div&gt;Вызов гос. органов&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#FFCCCC;" vertex="1" parent="1">
+          <mxGeometry x="210" y="540" width="160" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-42" value="Дипфейк&lt;div&gt;Угрозы&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#FFCCCC;" vertex="1" parent="1">
+          <mxGeometry x="400" y="540" width="160" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-43" value="Спам&lt;div&gt;Мошенничество&lt;/div&gt;&lt;div&gt;Попытки входа на различные сервисы&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#FFCCCC;" vertex="1" parent="1">
+          <mxGeometry x="595" y="540" width="160" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-45" value="Зависит от характера заметок&lt;div&gt;Вымогательство&lt;/div&gt;&lt;div&gt;Угрозы&lt;/div&gt;&lt;div&gt;Доступ к аккаунтам&lt;/div&gt;&lt;div&gt;Доступ к распорядку&amp;nbsp;&lt;/div&gt;&lt;div&gt;дня&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#FFCCCC;" vertex="1" parent="1">
+          <mxGeometry x="780" y="540" width="160" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-46" value="Угрозы&lt;div&gt;Вымогательство&lt;/div&gt;&lt;div&gt;Реклама (если такой алгоритм существует)&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#FFCCCC;" vertex="1" parent="1">
+          <mxGeometry x="965" y="540" width="160" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-47" value="Доступ к корпоративной почте и данным производственного цикла предприятия&lt;div&gt;Доступ к ПО&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#FFCCCC;" vertex="1" parent="1">
+          <mxGeometry x="1160" y="540" width="160" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-48" value="Дипфейк" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#FFCCCC;" vertex="1" parent="1">
+          <mxGeometry x="1355" y="540" width="160" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-49" value="Не указывать номер телефона" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#99FFFF;" vertex="1" parent="1">
+          <mxGeometry x="20" y="690" width="145" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-50" value="Иметь запасную симку и пользоваться ей" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#99FFFF;" vertex="1" parent="1">
+          <mxGeometry x="20" y="790" width="145" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-51" value="Ставить блок на неизвестные контакты" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#99FFFF;" vertex="1" parent="1">
+          <mxGeometry x="20" y="890" width="145" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-52" value="Не указывать адрес" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#99FFFF;" vertex="1" parent="1">
+          <mxGeometry x="210" y="690" width="145" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-53" value="Не сохранять адрес в сервисах" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#99FFFF;" vertex="1" parent="1">
+          <mxGeometry x="210" y="790" width="145" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-54" value="Использовать технологии для смены IP" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#FFB366;" vertex="1" parent="1">
+          <mxGeometry x="210" y="890" width="145" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-56" value="Не выкладывать фотографии" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#99FFFF;" vertex="1" parent="1">
+          <mxGeometry x="405" y="690" width="145" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-57" value="Не обмениваться фотографиями в сообщениях" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#FFB366;" vertex="1" parent="1">
+          <mxGeometry x="405" y="790" width="145" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-58" value="Не хранить фотографии на телефоне/ПК" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#FFB366;" vertex="1" parent="1">
+          <mxGeometry x="405" y="890" width="145" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-59" value="Не фотографироваться на телефоны других" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#FFB366;" vertex="1" parent="1">
+          <mxGeometry x="402.5" y="990" width="145" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-60" value="Не привязывать одну почту ко многим сервисам" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#99FFFF;" vertex="1" parent="1">
+          <mxGeometry x="603.75" y="690" width="145" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-61" value="Включать двухфакторную авторизацию" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#99FFFF;" vertex="1" parent="1">
+          <mxGeometry x="603.75" y="790" width="145" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-64" value="eSim для банков" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#FFB366;" vertex="1" parent="1">
+          <mxGeometry x="20" y="990" width="145" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-65" value="Симкарта с пинкодом" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#FFB366;" vertex="1" parent="1">
+          <mxGeometry x="15" y="1089" width="145" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-66" value="Указывать всегда разные адреса" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#FFB366;" vertex="1" parent="1">
+          <mxGeometry x="210" y="990" width="145" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-67" value="Доставки только на ПВЗ" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#FFB366;" vertex="1" parent="1">
+          <mxGeometry x="210" y="1089" width="145" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-70" value="Пароли на заметках" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#99FFFF;" vertex="1" parent="1">
+          <mxGeometry x="785" y="690" width="145" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-71" value="Сервисы с шифрованием" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#99FFFF;" vertex="1" parent="1">
+          <mxGeometry x="785" y="790" width="145" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-72" value="Не использовать прямые имена и местоимения" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#99FFFF;" vertex="1" parent="1">
+          <mxGeometry x="785" y="890" width="145" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-73" value="Делить информацию на несколько носителей" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#FFB366;" vertex="1" parent="1">
+          <mxGeometry x="785" y="990" width="145" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-74" value="Все заметки в бумажном виде" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#FFB366;" vertex="1" parent="1">
+          <mxGeometry x="790" y="1089" width="145" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-75" value="Не упомянать родственников в соцсетях" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#FFB366;" vertex="1" parent="1">
+          <mxGeometry x="975" y="690" width="145" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-76" value="Общение в мессенджерах через другие учётные записи" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#FFB366;" vertex="1" parent="1">
+          <mxGeometry x="975" y="790" width="145" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-77" value="Нет общих фото" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#99FFFF;" vertex="1" parent="1">
+          <mxGeometry x="975" y="890" width="145" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-78" value="Связь через доверенное лицо" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#FFB366;" vertex="1" parent="1">
+          <mxGeometry x="975" y="990" width="145" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-79" value="Смена фамилии" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#FFB366;" vertex="1" parent="1">
+          <mxGeometry x="980" y="1089" width="145" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-80" value="Двухфакторная авторизация" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#99FFFF;" vertex="1" parent="1">
+          <mxGeometry x="1160" y="690" width="145" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-81" value="Уникальные пароли" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#99FFFF;" vertex="1" parent="1">
+          <mxGeometry x="1160" y="790" width="145" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-82" value="Смена пароля с переодичностью" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#99FFFF;" vertex="1" parent="1">
+          <mxGeometry x="1160" y="890" width="145" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-83" value="Вход только через локальную сеть" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#99FFFF;" vertex="1" parent="1">
+          <mxGeometry x="1155" y="990" width="145" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-84" value="Не записывать голосовые" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#FFB366;" vertex="1" parent="1">
+          <mxGeometry x="1355" y="690" width="145" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="i9uNwf37byWOV-dA2p1B-85" value="Не вести прямые эфиры" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#99FFFF;" vertex="1" parent="1">
+          <mxGeometry x="1355" y="790" width="145" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
